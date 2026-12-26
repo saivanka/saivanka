@@ -52,12 +52,12 @@ I build and run cloud infrastructure end to end — CI/CD pipelines, infrastruct
 ## 💼 Experience Snapshot
 
 - **Southwest Airlines** — DevOps Engineer, Infrastructure & CI/CD
-- **Credit Acceptance** — DevOps Engineer, CI/CD & Cloud Automation
+- **Credit Acceptance** — DevOps Engineer, CI/CD & Cloud Automation — built 15+ CI/CD pipelines using Jenkins and GitHub Actions; provisioned AWS infrastructure with Terraform and Ansible.
 - **Nissan Motor Corporation** — Software Engineer
 
 ---
 
 ## 📊 GitHub Stats
 
-![Sai's GitHub stats](https://github-readme-stats.vercel.app/api?username=saivanka&show_icons=true&theme=radical)
+
 ![GitHub streak](https://streak-stats.demolab.com?user=saivanka&theme=radical)

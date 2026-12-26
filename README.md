@@ -4,7 +4,7 @@
 
 Dallas–Fort Worth, TX · M.S. in Computer Information & Science, University of North Texas
 
-[LinkedIn](https://www.linkedin.com/in/ssvanka/) · [Hugging Face](https://huggingface.co/saisatyapavanpanduvanka) · [Kaggle](https://www.kaggle.com/datasets/saivanka/gas-prices-weekly)
+[LinkedIn](https://www.linkedin.com/in/ssvanka/) · [Hugging Face](https://huggingface.co/saisatyapavanpanduvanka) · [Kaggle](https://www.kaggle.com/datasets/saivanka/us-retail-gasoline-and-diesel-prices-weekly)
 
 I work across the software delivery lifecycle, with a focus on cloud infrastructure, infrastructure as code, container orchestration, CI/CD and observability. My portfolio includes hands-on projects in cloud engineering, data pipelines and test automation.
 
